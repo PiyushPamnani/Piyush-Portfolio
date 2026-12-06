@@ -1,7 +1,25 @@
-import ME from "../../assets/about-piyush.jpeg";
-import { FiAward } from "react-icons/fi";
-import { VscFolderLibrary } from "react-icons/vsc";
+import ME from "../../assets/about-piyush.webp";
+import { FiLinkedin, FiGithub, FiArrowUpRight } from "react-icons/fi";
 import "./about.css";
+
+const EXPERIENCE = "2+ Years";
+
+const PROFILE_CARDS = [
+  {
+    href: "https://www.linkedin.com/in/piyushpamnani2001/",
+    Icon: FiLinkedin,
+    title: "Experience",
+    value: EXPERIENCE,
+    cta: "View on LinkedIn",
+  },
+  {
+    href: "https://github.com/PiyushPamnani",
+    Icon: FiGithub,
+    title: "Projects",
+    value: "Code & Live Demos",
+    cta: "View on GitHub",
+  },
+];
 
 const About = () => {
   return (
@@ -12,23 +30,35 @@ const About = () => {
       <div className="container about__container">
         <div className="about_me">
           <div className="about_me-img">
-            <img src={ME} alt="about-piyush" />
+            <img
+              src={ME}
+              alt="Piyush Pamnani"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
         </div>
 
         <div className="about_content">
           <div className="about_cards">
-            <article className="about_card">
-              <FiAward className="about_icon" />
-              <h5>Experience</h5>
-              <small>2+ year</small>
-            </article>
-
-            <article className="about_card">
-              <VscFolderLibrary className="about_icon" />
-              <h5>Projects</h5>
-              <small>10 Completed</small>
-            </article>
+            {PROFILE_CARDS.map(({ href, Icon, title, value, cta }) => (
+              <a
+                key={title}
+                href={href}
+                target="_blank"
+                rel="me noopener noreferrer"
+                className="about_card about_card--link"
+              >
+                <Icon className="about_icon" aria-hidden="true" />
+                <h3 className="about_card-title">{title}</h3>{" "}
+                <small>{value}</small>{" "}
+                <span className="about_card-cta">
+                  {cta}
+                  <FiArrowUpRight aria-hidden="true" />
+                  <span className="visually-hidden"> (opens in a new tab)</span>
+                </span>
+              </a>
+            ))}
           </div>
 
           <p>

@@ -1,6 +1,6 @@
-import deqodeImg from "../../assets/experience/deqode.jpg";
-import jioImg from "../../assets/experience/jio.png";
-import evolveImg from "../../assets/experience/evolve.jpg";
+import deqodeImg from "../../assets/experience/deqode.webp";
+import jioImg from "../../assets/experience/jio.webp";
+import evolveImg from "../../assets/experience/evolve.webp";
 import confidential from "../../assets/experience/confidential.webp";
 
 export const experiences = [

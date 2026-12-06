@@ -8,7 +8,7 @@ const Footer = () => {
 
       <ul className="permalinks">
         <li>
-          <a href="/">Home</a>
+          <a href="#">Home</a>
         </li>
         <li>
           <a href="#about">About</a>
@@ -32,25 +32,33 @@ const Footer = () => {
           href="https://instagram.com/piyush.pamnani"
           target="_blank"
           rel="noreferrer"
+          aria-label="Piyush Pamnani on Instagram"
         >
-          <BsInstagram />
+          <BsInstagram aria-hidden="true" />
         </a>
         <a
           href="https://github.com/PiyushPamnani"
           target="_blank"
           rel="noreferrer"
+          aria-label="Piyush Pamnani on GitHub"
         >
-          <BsGithub />
+          <BsGithub aria-hidden="true" />
         </a>
         <a
           href="https://www.linkedin.com/in/piyushpamnani2001"
           target="_blank"
           rel="noreferrer"
+          aria-label="Piyush Pamnani on LinkedIn"
         >
-          <BsLinkedin />
+          <BsLinkedin aria-hidden="true" />
         </a>
-        <a href="https://twitter.com/Piyush2P" target="_blank" rel="noreferrer">
-          <BsTwitter />
+        <a
+          href="https://twitter.com/Piyush2P"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Piyush Pamnani on X (Twitter)"
+        >
+          <BsTwitter aria-hidden="true" />
         </a>
       </div>
 

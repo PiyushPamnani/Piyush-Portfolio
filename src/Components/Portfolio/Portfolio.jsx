@@ -33,6 +33,7 @@ const Portfolio = () => {
         </div>
         <Swiper
           className="container portfolio__container"
+          lazyPreloadPrevNext={1}
           modules={[Pagination, Navigation]}
           spaceBetween={40}
           slidesPerView={1}
@@ -85,8 +86,10 @@ const Portfolio = () => {
                     <div className="portfolio_item-img">
                       <img
                         src={image}
-                        height="285px"
-                        alt="piyush-portfolio-imgs"
+                        alt={`${title} project screenshot`}
+                        height="285"
+                        loading="lazy"
+                        decoding="async"
                       />
                     </div>
                     <h3>{title}</h3>
