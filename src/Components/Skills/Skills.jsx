@@ -1,10 +1,10 @@
 import SkillCard from "./SkillCard";
 import "./skills.css";
 
-import programmingBg from "../../assets/skills/programming.avif";
-import webBg from "../../assets/skills/web-languages.avif";
-import dbBg from "../../assets/skills/dbms.avif";
-import toolsBg from "../../assets/skills/testing-tools.avif";
+import programmingBg from "../../assets/skills/programming.webp";
+import webBg from "../../assets/skills/web-languages.webp";
+import dbBg from "../../assets/skills/dbms.webp";
+import toolsBg from "../../assets/skills/testing-tools.webp";
 
 const Skills = () => {
   const skillsData = [

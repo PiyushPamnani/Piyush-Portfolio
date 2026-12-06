@@ -34,8 +34,12 @@ const Experience = () => {
                 {exp.logo && (
                   <img
                     src={exp.logo}
-                    alt={exp.company}
+                    alt={`${exp.company} logo`}
                     className="timeline-logo"
+                    width="40"
+                    height="40"
+                    loading="lazy"
+                    decoding="async"
                   />
                 )}
               </div>

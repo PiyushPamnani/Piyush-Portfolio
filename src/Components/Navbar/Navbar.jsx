@@ -61,45 +61,51 @@ const Navbar = () => {
     <nav>
       <a
         href="#"
+        aria-label="Home"
         onClick={() => setActiveNav("#")}
         className={activeNav === "#" ? "active" : ""}
       >
-        <AiOutlineHome />
+        <AiOutlineHome aria-hidden="true" />
       </a>
       <a
         href="#about"
+        aria-label="About"
         onClick={() => setActiveNav("#about")}
         className={activeNav === "#about" ? "active" : ""}
       >
-        <AiOutlineUser />
+        <AiOutlineUser aria-hidden="true" />
       </a>
       <a
         href="#skills"
+        aria-label="Skills"
         onClick={() => setActiveNav("#skills")}
         className={activeNav === "#skills" ? "active" : ""}
       >
-        <SiDatabricks />
+        <SiDatabricks aria-hidden="true" />
       </a>
       <a
         href="#experience"
+        aria-label="Experience"
         onClick={() => setActiveNav("#experience")}
         className={activeNav === "#experience" ? "active" : ""}
       >
-        <TbBook2 />
+        <TbBook2 aria-hidden="true" />
       </a>
       <a
         href="#portfolio"
+        aria-label="Portfolio"
         onClick={() => setActiveNav("#portfolio")}
         className={activeNav === "#portfolio" ? "active" : ""}
       >
-        <VscFileSymlinkDirectory />
+        <VscFileSymlinkDirectory aria-hidden="true" />
       </a>
       <a
         href="#contact"
+        aria-label="Contact"
         onClick={() => setActiveNav("#contact")}
         className={activeNav === "#contact" ? "active" : ""}
       >
-        <AiOutlineMessage />
+        <AiOutlineMessage aria-hidden="true" />
       </a>
     </nav>
   );

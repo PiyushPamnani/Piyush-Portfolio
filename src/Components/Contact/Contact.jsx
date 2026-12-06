@@ -87,7 +87,7 @@ const Contact = () => {
             <VscMail className="contact_option-icon" />
             <h4>Email</h4>
             <h5>piyushpamnani46@gmail.com</h5>
-            <a href="mailto:piyushpamnani46@gmail.com">Click Here</a>
+            <a href="mailto:piyushpamnani46@gmail.com">Send an Email</a>
           </article>
           {/* ======================================== */}
 
@@ -100,7 +100,7 @@ const Contact = () => {
               target="_blank"
               rel="noreferrer"
             >
-              Click Here
+              Chat on WhatsApp
             </a>
           </article>
           {/* ======================================== */}
@@ -114,7 +114,7 @@ const Contact = () => {
               target="_blank"
               rel="noreferrer"
             >
-              Click Here
+              Message on Instagram
             </a>
           </article>
         </div>

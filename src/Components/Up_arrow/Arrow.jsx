@@ -21,9 +21,9 @@ const Arrow = () => {
 
   return (
     <div>
-      <a href="/" className={`${nameClass} active`}>
+      <a href="#" aria-label="Back to top" className={`${nameClass} active`}>
         <i>
-          <BsArrowUpSquareFill />
+          <BsArrowUpSquareFill aria-hidden="true" />
         </i>
       </a>
     </div>
